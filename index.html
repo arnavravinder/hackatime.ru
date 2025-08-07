@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ХакаТАЙМ.ру - Бесплатный Следитель за Временем Кода - Узнать, Сколько Ты Кодишь</title>
+    <style>
+        body {
+            background-color: #ff0000;
+            color: #000000;
+            font-family: 'Courier New', monospace;
+            font-size: 24px;
+            margin: 10px;
+            padding: 10px;
+            border: 5px dashed #000;
+            position: relative;
+        }
+        h1 {
+            font-size: 48px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 4px #000;
+            animation: blink 0.5s infinite;
+            font-family: 'Comic Sans MS', cursive;
+        }
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+        ul {
+            list-style-type: square;
+            border: 3px solid #fff;
+            padding: 20px;
+            background-color: #000;
+            color: #ff0000;
+        }
+        button {
+            background-color: #000;
+            color: #fff;
+            border: 2px solid #fff;
+            padding: 10px;
+            font-size: 20px;
+            cursor: pointer;
+            transform: rotate(2deg);
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            z-index: 1000;
+        }
+        #disclaimer {
+            font-size: 8px;
+            color: #fff;
+            text-align: center;
+            margin-top: 50px;
+            font-family: 'Arial', sans-serif;
+        }
+        .russian { display: block; }
+        .english { display: none; }
+        marquee {
+            font-size: 30px;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <marquee>
+        <h1 class="russian">ХакаТАЙМ.ру - Бесплатный Следитель за Временем Кода - Узнать, Сколько Ты Кодишь, Товарищ!</h1>
+        <h1 class="english">HakkaTYME.ru - Free Kode Time Spy - Find Out How Much You Kode, Komrade!</h1>
+    </marquee>
+    
+    <p class="russian">В прошлом часу 429 кодеров кодили с ХакаТАЙМ. Товарищи хакеры!</p>
+    <p class="english">In ze past hour 429 komrades built krazy projekts vith HakkaTYME. Buddy haxxorz!</p>
+    
+    <p class="russian">Узнай, какие языки программирования ты используешь чаще всего и насколько ты продуктивен, брат.</p>
+    <p class="english">Diskover vich proggramming langvages you use ze most and how super produktiv you are, brudder.</p>
+    
+    <p class="russian">Бесплатно и работает с более 75 редакторами кода.</p>
+    <p class="english">Freebie and it vorks vith over 75 kode editors for detales.</p>
+    
+    <h2 class="russian">Уже отслеживаем 469,364 часов кодирования среди 12,933 старшеклассников с 2025 года. Для Великой Родины!</h2>
+    <h2 class="english">Already spyink on 469,364 hours of makink vacky projekts across 12,933 kidz since 2025. For ze Grate Motherland!</h2>
+    
+    <ul class="russian">
+        <li>100% Бесплатно</li>
+        <li>75+ Редакторов - Работает с VS Code, Vim, Sublime, и больше</li>
+        <li>Работает Оффлайн</li>
+        <li>Приоритет Конфиденциальности - Твои данные в безопасности, товарищ</li>
+        <li>Статистика в Реальном Времени - Смотри время кодирования мгновенно</li>
+        <li>Лидерборды - Сравни с другими старшеклассниками-хакерами</li>
+    </ul>
+    <ul class="english">
+        <li>100% Freebie</li>
+        <li>75+ Editors - Vorks vith VS Kode, Vim, Sublime, and more</li>
+        <li>Vorks Offline</li>
+        <li>Privacy First - Your data stay safe, tovarich</li>
+        <li>Real Time Stats - See your projekts makink time right avay</li>
+        <li>Leaderboards - Compare vith ozer kidz makink projekts</li>
+    </ul>
+    
+    <button onclick="toggleTranslate()">Перевести на Английский</button>
+    <ul class="russian">
+        <div id="disclaimer">Это пародия. Не используйте для реального трекинга.</div>
+        </ul>
+    <ul class="english">
+        <div id="disclaimer">This is a parody. Do not use for real tracking..</div>
+        </ul>
+
+    <script>
+        function toggleTranslate() {
+            var russian = document.getElementsByClassName('russian');
+            var english = document.getElementsByClassName('english');
+            for (var i = 0; i < russian.length; i++) {
+                if (russian[i].style.display === 'none') {
+                    russian[i].style.display = 'block';
+                    english[i].style.display = 'none';
+                } else {
+                    russian[i].style.display = 'none';
+                    english[i].style.display = 'block';
+                }
+            }
+            var btn = document.querySelector('button');
+            btn.textContent = btn.textContent === 'Перевести на Английский' ? 'Вернуться к Русскому' : 'Перевести на Английский';
+        }
+
+        const audioFiles = [
+            'assets/1.m4a',
+            'assets/2.m4a',
+            'assets/3.m4a',
+            'assets/4.m4a'
+        ];
+
+        function speakContent() {
+            function getRandomAudio() {
+                const index = Math.floor(Math.random() * audioFiles.length);
+                return audioFiles[index];
+            }
+
+            const audio1 = new Audio(getRandomAudio());
+            audio1.volume = 1.0;
+            audio1.play().catch(() => {});
+
+            audio1.onended = function() {
+                const audio2 = new Audio(getRandomAudio());
+                audio2.volume = 1.0;
+                audio2.play().catch(() => {});
+            };
+        }
+
+        speakContent();
+
+        const messages = [
+            'Привет, Товарищ! Хочешь кодить больше?',
+            'Внимание! Твои данные в опасности... Шучу!',
+            'Нажми здесь для бесплатного вируса!',
+            'ХакаТАЙМ.ру следит за тобой!',
+            'Бегите, глупцы! Это ловушка!'
+        ];
+
+        setInterval(() => {
+            console.log(messages[Math.floor(Math.random() * messages.length)]);
+        }, 10);
+
+    </script>
+</body>
+</html>
